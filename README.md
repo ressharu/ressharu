@@ -1,9 +1,9 @@
 ## Hi there 👋
-HN: れす
+HN: ress
 
 所属: 会津大学
 
-最近やってること: iOS開発
+メイン: iOS
 
 
 ## Stats 📈
